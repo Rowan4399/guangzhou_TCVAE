@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Optional raw data and local rebuild artifacts
+data/raw/
+data/*.parquet
+data/*latlon_resampled*.npz
+
+# Local training intermediates
+results/*latest*.pt
+results/*epoch*.pt
+results/training_curves.png
