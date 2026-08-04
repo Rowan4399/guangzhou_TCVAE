@@ -35,13 +35,10 @@ from traffic.core import Traffic
 
 PROJECT_DIR = Path(__file__).resolve().parent
 DEFAULT_SOURCE = (
-    PROJECT_DIR.parent
-    / "deep-traffic-generation-paper"
-    / "data"
-    / "landing_guangzhou.parquet"
+    PROJECT_DIR / "data" / "raw" / "landing_guangzhou.parquet"
 )
 DEFAULT_OUTPUT = (
-    PROJECT_DIR / "data" / "raw" / "landing_guangzhou_traffic_aligned.parquet"
+    PROJECT_DIR / "results" / "landing_guangzhou_traffic_aligned.parquet"
 )
 
 # Guangzhou Baiyun Airport.  This is the common endpoint assigned to every

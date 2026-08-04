@@ -7,3 +7,6 @@ matplotlib
 torch
 jupyter
 ipykernel
+traffic>=2.12
+cartes>=0.8.6
+pyproj
